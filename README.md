@@ -1,37 +1,55 @@
-# Beacon Strength Plotter
+# Parks n Peaks — Spot Monitor
 
-Beacon Strength Plotter is a Windows 10 and 11 program for monitoring and recording amateur radio beacon signals from Icom transceivers via CI-V. Plot live S-meter readings in S-units or estimated dBm, track changes in propagation, and save recordings for later comparison.
+**For the hunter!** Free Windows amateur-radio software for finding and following park and summit activations, with optional dual-radio CAT control and private Hunter Chat.
 
-[Download the Windows installer](https://github.com/AM3FS/Beacon-Strength-Plotter/releases/latest) · [Quick Start](docs/Beacon-Plotter-Quick-Start.pdf) · [Operating Guide](docs/Beacon-Plotter-Operating-Guide.pdf)
+Developed by **VK3FS** · [3fs.net.au](https://3fs.net.au/)
 
-![Beacon Strength Plotter on Windows showing blue 144 MHz and green 432 MHz traces, frequency and callsign markers, and a right-side signal reading](beacon-strength-plotter.png)
+[**Windows downloads**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
 
-## New in v1.0.9
+![Parks n Peaks Spot Monitor Windows application — earlier screenshot](spot-monitor-preview.png)
 
-- **Measure two points** — Place A and B on the trace to see elapsed time and change in signal level.
-- **Beacon lift alerts** — Set an audible alert for a saved beacon frequency when its estimated signal level stays at or above your dBm threshold for a chosen time.
-- **Unattended daily recording** — Save dated `.bplot` files to a folder of your choice. Snapshots are written every 30 seconds while samples arrive, with a new file at midnight UTC.
-- **Compare saved plots** — Overlay two recordings on a shared frequency, aligned by UTC time of day.
-- **Scan beacon frequencies** — Cycle through selected presets with a configurable dwell time. Filter the plot to one frequency to see the gaps while the radio was tuned elsewhere.
-- **Plot comments and latest-level guide** — Right-click the trace to add a timestamped comment that stays with the saved plot. Toggle the right-side reading and dotted horizontal guide in **Setup → Y-axis units**.
+*Windows interface shown above is an earlier version. The v1.3.71 screenshot will replace it when the updated image is uploaded.*
 
-![Tools menu showing measurement, lift alerts, daily recording, scanning and frequency filtering](beacon-plotter-tools.png)
+## What Spot Monitor does
 
-## Features
+Spot Monitor brings live **POTA, WWFF, SOTA, SiOTA, ZLOTA and LLOTA** activations together in a convenient hunter-focused interface. Choose a regional or worldwide spot source, narrow down stations by mode, country or program, and quickly see callsign, frequency, park reference, spot age, park details, and — where available — distance and bearing.
 
-- **Live Icom CI-V monitoring** — See signal strength, tuned frequency and connection status. Scroll through up to 24 hours of readings, zoom in on weak signals, pause or return to Live. Set the sampling interval, smoothing and S9 reference.
-- **Band colours and frequency markers** — Follow different bands on one plot. Dashed markers identify frequency changes, with the beacon callsign shown when known.
-- **Save and share** — Save and reopen plots, export timestamped raw CI-V readings to CSV, or copy a screenshot.
-- **Beacon presets and VKSpotter** — Manage colour-coded presets, tune to a saved frequency in CW, and look up or import multiple frequencies from VKSpotter.
-- **Distance, bearing and terrain** — Use Maidenhead locators to calculate distance and true bearing. Open the path in **OK1CDJ PathProfile** without a subscription, API key or configuration. **Google Maps and elevation** uses your Google Maps API key and offers KML export.
-- **Propagation charts** — Automatically fetch the latest Bureau of Meteorology synoptic chart, use a custom chart image URL, or open your preferred Hepburn forecast.
-- **Radio auto-connect** — Discover Windows USB and virtual COM ports and retry after an unexpected connection loss.
-- **Display, help and updates** — Show your callsign in the title, choose Day, Night or Auto mode, open the guides from **Help**, and check for new releases in **Setup**.
+### Key features
 
-## Supported Icom radios
+- **Live activation spots:** automatic refresh; filter by SSB, CW, FT8, FT4, AM or FM; choose VK, ZL, VK/ZL or worldwide spots.
+- **Dual-radio CAT:** separately configured HF and VHF/UHF radios, with click-to-tune, supported Icom and Yaesu choices, mode-sensitive frequency presets and preferred receive filters. CAT control is for tuning; the program does not initiate transmission.
+- **Receiver audio mute (v1.3.71):** independent HF and VHF mute/unmute controls that save and restore supported radios' AF gain. Compatibility depends on radio model and CAT connection.
+- **Icom CAT Sharing:** the Windows installer being prepared for v1.3.71 bundles **Icom CAT Sharing v0.8.21**, allowing multiple CAT clients to share a supported Icom radio.
+- **Park History & Worked:** review parks seen during the current UTC day, inspect previous spots and mark parks/modes worked, with UTC timestamps.
+- **Wanted Stations:** visual and optional audible alerts for selected callsigns, with optional Android watchlist synchronisation.
+- **Hunter Chat:** private one-to-one operator invitations using callsigns, registration with email verification and administrator approval, and access-key recovery. No public operator directory.
+- **Ham2K integration:** optional prefill/Bridge workflow following verified CAT tuning; works independently of Spot Monitor's live spotting.
+- **QRZ first-name lookup:** optional feature using your own QRZ XML access.
+- **HF Conditions:** solar flux, A- and K-indices, estimated daytime/night-time HF band conditions, and BoM Australasian T-index and foF2 maps.
+- **Flexible operating view:** Day, Night and Auto themes, Compact View, local/UTC clocks, update checks and setup wizard.
 
-Built-in CI-V presets are available for the **IC-905, IC-9700, IC-705, IC-7300, IC-7300MK2, IC-7610 and IC-7760**. For other compatible Icom radios, select **Custom Icom** and enter your radio’s CI-V address.
+## Installing on Windows
 
-## Install
+1. Open [Releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases).
+2. Download the Windows installer for the version you want, when available.
+3. Run the installer, then complete the **four-step First-Run Setup Wizard**.
+4. Select your radio connections (or **None** if you only want live spots). Test CAT before enabling click-to-tune.
+5. Enter your callsign and Maidenhead locator under **Station Details**. If using Hunter Chat, register/recover an access key from its Connection Settings.
 
-Download **VK3FS-Beacon-Strength-Plotter-Setup.exe** from the latest release assets and run it on Windows 10 or 11. Open the Quick Start for radio connection and setup instructions.
+**Release status:** the combined **v1.3.71 Windows installer** (Spot Monitor + Icom CAT Sharing v0.8.21) is being prepared and tested; do not assume it is published yet. Existing releases remain accessible from [Releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases).
+
+Virtual COM-port pairs, Icom drivers, radio CI-V settings and third-party logging tools may require separate configuration on your PC. The bundled CAT Sharing application does not automatically install or configure COM-port drivers.
+
+## Android tablet edition
+
+A separate landscape tablet version is available. See the [Android release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) and [installation guide](docs/android-installation.md). Its release and version numbering are independent of the Windows edition.
+
+![Parks n Peaks Spot Monitor Android tablet in Day mode](screenshots/android-tablet-worldwide-day-v1.0.22.png)
+
+## Safety and support
+
+Only enable automatic or click-to-tune control when the correct radio, COM port, baud rate and CI-V address have been selected. Receiver mute changes radio AF gain and should be restored before disconnecting. Spot feeds and propagation estimates are third-party services and may be delayed or unavailable.
+
+**Provided as-is, without warranty. Install and operate at your own risk.**
+
+Project: [github.com/AM3FS/Parks-n-Peaks-Spot-Monitor](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor) · Website: [3fs.net.au](https://3fs.net.au/)
