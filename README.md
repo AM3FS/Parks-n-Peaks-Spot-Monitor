@@ -6,9 +6,9 @@ Developed by **VK3FS** · [3fs.net.au](https://3fs.net.au/)
 
 [**Windows downloads**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
 
-![Parks n Peaks Spot Monitor Windows application — earlier screenshot](spot-monitor-preview.png)
+![Parks n Peaks Spot Monitor v1.3.71 Windows interface, including independent HF and VHF receiver mute controls](spot-monitor-v1.3.71.webp)
 
-*Windows interface shown above is an earlier version. The v1.3.71 screenshot will replace it when the updated image is uploaded.*
+*Parks n Peaks Spot Monitor v1.3.71 — live spots, dual-radio CAT and receiver audio mute controls.*
 
 ## What Spot Monitor does
 
