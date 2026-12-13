@@ -4,9 +4,9 @@
 
 Developed by **VK3FS** · [3fs.net.au](https://3fs.net.au/)
 
-[**Windows releases and installer downloads**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
+[**Download Windows v1.3.85 installer**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.85/ParksPeaksSpotMonitor_Setup_v1.3.85.exe) · [All releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
 
-> **Version status (14 December 2026):** The latest Windows development build documented here is **v1.3.85**. The most recent **published GitHub Windows installer** remains **v1.3.71** until a newer installer is uploaded. Do not mistake the v1.3.85 documentation for an installer download. Icom CAT Sharing **v0.8.36** is a compatible companion; the published v1.3.71 installer contains the older CAT Sharing v0.8.21.
+> **Windows v1.3.85 is now published on GitHub** with its installer and PDF guides. The installer was compiled and opened to the **Ready to Install** screen, but a complete installation test has **not yet been performed**. The previous v1.3.71 release remains available. **Icom CAT Sharing v0.8.36** is a compatible, separately installed companion and is not included in the v1.3.85 installer.
 
 ![Parks n Peaks Spot Monitor v1.3.71 historical Windows interface](spot-monitor-v1.3.71.webp)
 
@@ -16,7 +16,7 @@ Developed by **VK3FS** · [3fs.net.au](https://3fs.net.au/)
 
 Spot Monitor displays live **POTA, WWFF, SOTA, SiOTA, ZLOTA, LLOTA and AUSParks** activation spots from the Parks n Peaks feed. A hunter can filter by mode, location and program, then view callsigns, frequency, park reference, spot age, park details, distance and bearing where available.
 
-### Windows v1.3.85 development features
+### Windows v1.3.85 features
 
 - **Live spot filters:** one-click All/SSB/AM/FM/FT8/FT4/CW mode buttons; Country and Program dropdowns. Country includes **All, VK only, ZL only, VK + ZL, Japan, United States and Europe**. International selections use the Worldwide feed as needed.
 - **P1/P2 snapshots:** save and recall Mode, Country and Program. Optionally capture the **actual CAT frequency and radio mode** for a specific HF or VHF/UHF slot; restoring radio state can be switched off under Display Options.
@@ -34,7 +34,7 @@ Spot Monitor displays live **POTA, WWFF, SOTA, SiOTA, ZLOTA, LLOTA and AUSParks*
 ## Windows installation
 
 1. Open [Releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) and select the version you want.
-2. Download its **Windows installer** if one is listed. The latest published installer is currently **v1.3.71**; v1.3.85 is documented as a development build, **not yet a published installer**.
+2. Download [**ParksPeaksSpotMonitor_Setup_v1.3.85.exe**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.85/ParksPeaksSpotMonitor_Setup_v1.3.85.exe) from the [v1.3.85 release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/v1.3.85). This is the published installer; full installation testing is still pending.
 3. For a **source-and-EXE-builder ZIP**, extract the matching package and build on Windows using its included `BUILD_WINDOWS.bat`. Such a ZIP is not itself a compiled Windows installer.
 4. Complete Settings → Setup Wizard, select optional radio connections, and set your callsign and Maidenhead locator under Station Details.
 5. Check the radio frequency and mode before transmitting. The application can monitor spots without any CAT connection.
