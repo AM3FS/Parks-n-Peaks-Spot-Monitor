@@ -47,7 +47,10 @@ Prepared PDFs for this development update:
 - `Parks_n_Peaks_v1.3.85_Quick_Start_Guide.pdf`
 - `Icom_CAT_Sharing_v0.8.36_Quick_Start.pdf`
 
-These are **pending binary upload** and should only be linked here once confirmed available on GitHub.
+The PDFs have now been uploaded to the repository's `docs` directory:
+- [Windows Operations Manual](Parks_n_Peaks_v1.3.85_Operations_Manual.pdf)
+- [Windows Quick Start](Parks_n_Peaks_v1.3.85_Quick_Start_Guide.pdf)
+- [Icom CAT Sharing Quick Start](Icom_CAT_Sharing_v0.8.36_Quick_Start.pdf)
 
 ## Release guidance
 
