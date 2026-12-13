@@ -1,54 +1,63 @@
 # Parks n Peaks — Spot Monitor
 
-**For the hunter!** Free Windows amateur-radio software for finding and following park and summit activations, with optional dual-radio CAT control and private Hunter Chat.
+**For the hunter!** Free Windows amateur-radio software for following parks and peaks activations, with optional dual-radio CAT control, rain radar and private Hunter Chat.
 
 Developed by **VK3FS** · [3fs.net.au](https://3fs.net.au/)
 
-[**Windows downloads**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
+[**Windows releases and installer downloads**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
 
-![Parks n Peaks Spot Monitor v1.3.71 Windows interface, including independent HF and VHF receiver mute controls](spot-monitor-v1.3.71.webp)
+> **Version status (14 December 2026):** The latest Windows development build documented here is **v1.3.85**. The most recent **published GitHub Windows installer** remains **v1.3.71** until a newer installer is uploaded. Do not mistake the v1.3.85 documentation for an installer download. Icom CAT Sharing **v0.8.36** is a compatible companion; the published v1.3.71 installer contains the older CAT Sharing v0.8.21.
 
-*Parks n Peaks Spot Monitor v1.3.71 — live spots, dual-radio CAT and receiver audio mute controls.*
+![Parks n Peaks Spot Monitor v1.3.71 historical Windows interface](spot-monitor-v1.3.71.webp)
+
+*Archived v1.3.71 screenshot. The v1.3.85 interface uses compact Country and Program dropdowns and P1/P2 presets.*
 
 ## What Spot Monitor does
 
-Spot Monitor brings live **POTA, WWFF, SOTA, SiOTA, ZLOTA and LLOTA** activations together in a convenient hunter-focused interface. Choose a regional or worldwide spot source, narrow down stations by mode, country or program, and quickly see callsign, frequency, park reference, spot age, park details, and — where available — distance and bearing.
+Spot Monitor displays live **POTA, WWFF, SOTA, SiOTA, ZLOTA, LLOTA and AUSParks** activation spots from the Parks n Peaks feed. A hunter can filter by mode, location and program, then view callsigns, frequency, park reference, spot age, park details, distance and bearing where available.
 
-### Key features
+### Windows v1.3.85 development features
 
-- **Live activation spots:** automatic refresh; filter by SSB, CW, FT8, FT4, AM or FM; choose VK, ZL, VK/ZL or worldwide spots.
-- **Dual-radio CAT:** separately configured HF and VHF/UHF radios, with click-to-tune, supported Icom and Yaesu choices, mode-sensitive frequency presets and preferred receive filters. CAT control is for tuning; the program does not initiate transmission.
-- **Receiver audio mute (v1.3.71):** independent HF and VHF mute/unmute controls that save and restore supported radios' AF gain. Compatibility depends on radio model and CAT connection.
-- **Icom CAT Sharing:** the Windows installer being prepared for v1.3.71 bundles **Icom CAT Sharing v0.8.21**, allowing multiple CAT clients to share a supported Icom radio.
-- **Park History & Worked:** review parks seen during the current UTC day, inspect previous spots and mark parks/modes worked, with UTC timestamps.
-- **Wanted Stations:** visual and optional audible alerts for selected callsigns, with optional Android watchlist synchronisation.
-- **Hunter Chat:** private one-to-one operator invitations using callsigns, registration with email verification and administrator approval, and access-key recovery. No public operator directory.
-- **Ham2K integration:** optional prefill/Bridge workflow following verified CAT tuning; works independently of Spot Monitor's live spotting.
-- **QRZ first-name lookup:** optional feature using your own QRZ XML access.
-- **HF Conditions:** solar flux, A- and K-indices, estimated daytime/night-time HF band conditions, and BoM Australasian T-index and foF2 maps.
-- **Flexible operating view:** Day, Night and Auto themes, Compact View, local/UTC clocks, update checks and setup wizard.
+- **Live spot filters:** one-click All/SSB/AM/FM/FT8/FT4/CW mode buttons; Country and Program dropdowns. Country includes **All, VK only, ZL only, VK + ZL, Japan, United States and Europe**. International selections use the Worldwide feed as needed.
+- **P1/P2 snapshots:** save and recall Mode, Country and Program. Optionally capture the **actual CAT frequency and radio mode** for a specific HF or VHF/UHF slot; restoring radio state can be switched off under Display Options.
+- **Worked marks and Park History:** Worked identity is **callsign + park reference + amateur band + mode**. A 40 m SSB contact does not automatically mark 40 m CW or 20 m SSB. History resets at 00:00 UTC.
+- **Dual-radio CAT:** separate HF and VHF/UHF slots, spot click-to-tune, editable mode-aware frequency presets and supported direct Icom/Yaesu, HRD and Icom CAT Server integrations. Spot Monitor does not initiate transmission.
+- **Icom CAT Sharing compatibility:** an optional separate server lets WSJT-X, Ham2K and Spot Monitor share a compatible Icom transceiver; Spot Monitor typically connects using raw CI-V TCP at `127.0.0.1:7820`.
+- **RainViewer:** animated Local Rain Radar and location-based Activator Rain Radar from the spot context menu.
+- **HF Conditions:** SFI, A and K, estimated HF band conditions and Bureau of Meteorology ionospheric maps.
+- **Wanted Stations:** visual and optional sound alerts, with optional Android watchlist synchronisation.
+- **Hunter Chat:** private, one-to-one callsign invitations, email verification, administrator approval, key recovery and Do Not Disturb. No public callsign directory.
+- **Ham2K bridge:** optional integration and prefill after verified CAT tuning; **this does not automatically save a QSO**.
+- **QRZ first names:** optional callsign lookup using your own QRZ credentials.
+- **Display options:** Day/Night/Auto themes, full/compact modes, optional CAT panel visibility and independent receiver AF-gain mute controls where supported.
 
-## Installing on Windows
+## Windows installation
 
-1. Open [Releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases).
-2. Download the Windows installer for the version you want, when available.
-3. Run the installer, then complete the **four-step First-Run Setup Wizard**.
-4. Select your radio connections (or **None** if you only want live spots). Test CAT before enabling click-to-tune.
-5. Enter your callsign and Maidenhead locator under **Station Details**. If using Hunter Chat, register/recover an access key from its Connection Settings.
+1. Open [Releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) and select the version you want.
+2. Download its **Windows installer** if one is listed. The latest published installer is currently **v1.3.71**; v1.3.85 is documented as a development build, **not yet a published installer**.
+3. For a **source-and-EXE-builder ZIP**, extract the matching package and build on Windows using its included `BUILD_WINDOWS.bat`. Such a ZIP is not itself a compiled Windows installer.
+4. Complete Settings → Setup Wizard, select optional radio connections, and set your callsign and Maidenhead locator under Station Details.
+5. Check the radio frequency and mode before transmitting. The application can monitor spots without any CAT connection.
 
-**Release status:** the combined **v1.3.71 Windows installer** (Spot Monitor + Icom CAT Sharing v0.8.21) is being prepared and tested; do not assume it is published yet. Existing releases remain accessible from [Releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases).
+Virtual COM pairs, Icom USB drivers, radio CI-V configuration and third-party logging programs may require separate installation or configuration.
 
-Virtual COM-port pairs, Icom drivers, radio CI-V settings and third-party logging tools may require separate configuration on your PC. The bundled CAT Sharing application does not automatically install or configure COM-port drivers.
+## Documentation and version history
+
+- [Windows v1.3.85 feature and release notes](docs/windows-v1.3.85-release-notes.md)
+- [Android installation guide](docs/android-installation.md)
+- [Android v1.0.22 release notes](docs/android-release-notes-v1.0.22.md)
+
+The illustrated **Windows v1.3.85 Operations Manual**, **Windows v1.3.85 Quick Start**, and **Icom CAT Sharing v0.8.36 Quick Start** have been prepared as PDFs for the next GitHub documentation upload. They are **not yet hosted in this repository**; links will be added after the files are uploaded.
 
 ## Android tablet edition
 
-A separate landscape tablet version is available. See the [Android release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) and [installation guide](docs/android-installation.md). Its release and version numbering are independent of the Windows edition.
+The Android tablet application is developed and released separately from Windows. See the [Android release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) and [installation guide](docs/android-installation.md).
 
 ![Parks n Peaks Spot Monitor Android tablet in Day mode](screenshots/android-tablet-worldwide-day-v1.0.22.png)
 
 ## Safety and support
 
-Only enable automatic or click-to-tune control when the correct radio, COM port, baud rate and CI-V address have been selected. Receiver mute changes radio AF gain and should be restored before disconnecting. Spot feeds and propagation estimates are third-party services and may be delayed or unavailable.
+Use the correct radio model, COM port, baud rate and CI-V address; verify receive frequency/mode and do not recall radio presets during transmission. Receiver mute adjusts AF gain only on supported CAT paths. External spot feeds, map data and propagation services can be delayed or unavailable. Keep Hunter Chat keys and other credentials private.
 
 **Provided as-is, without warranty. Install and operate at your own risk.**
 
