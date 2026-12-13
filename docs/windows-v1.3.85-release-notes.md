@@ -1,8 +1,8 @@
-# Windows Spot Monitor v1.3.85 — Development update
+# Windows Spot Monitor v1.3.85 — Release notes
 
-**14 December 2026 — documentation and development baseline**
+**14 December 2026 — Windows release**
 
-> This page describes a tested-on-Windows user build but is **not** an installer release. As of this documentation update, GitHub's latest publicly published Windows installer is v1.3.71. Do not link v1.3.85 here as a downloadable installer until its matching binary is uploaded and verified.
+> **Published installer:** [ParksPeaksSpotMonitor_Setup_v1.3.85.exe](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.85/ParksPeaksSpotMonitor_Setup_v1.3.85.exe). The Windows installer compiled successfully and reached the Ready to Install stage, but a complete installation test has not yet been performed. The v1.3.71 release remains available.
 
 ## What's new since the v1.3.71 installer
 
@@ -52,8 +52,8 @@ The PDFs have now been uploaded to the repository's `docs` directory:
 - [Windows Quick Start](Parks_n_Peaks_v1.3.85_Quick_Start_Guide.pdf)
 - [Icom CAT Sharing Quick Start](Icom_CAT_Sharing_v0.8.36_Quick_Start.pdf)
 
-## Release guidance
+## Release and installation guidance
 
-Do not replace the downloadable v1.3.71 Windows installer with an uncompiled source archive. When publishing v1.3.85 as a GitHub Release, include the Windows build/installer and its matching documentation, verify the actual release assets, and update the README links accordingly.
+The [v1.3.85 GitHub Release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/v1.3.85) contains the compiled Windows installer, while the three PDF guides are in the repository's `docs` directory. Back up existing settings before upgrading; the package has not undergone a complete install/uninstall test. Icom CAT Sharing v0.8.36 is a separately configured companion and is not bundled with this installer.
 
 See [the repository README](../README.md) and [published releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases).
