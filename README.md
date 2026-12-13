@@ -47,7 +47,9 @@ Virtual COM pairs, Icom USB drivers, radio CI-V configuration and third-party lo
 - [Android installation guide](docs/android-installation.md)
 - [Android v1.0.22 release notes](docs/android-release-notes-v1.0.22.md)
 
-The illustrated **Windows v1.3.85 Operations Manual**, **Windows v1.3.85 Quick Start**, and **Icom CAT Sharing v0.8.36 Quick Start** have been prepared as PDFs for the next GitHub documentation upload. They are **not yet hosted in this repository**; links will be added after the files are uploaded.
+- [Windows v1.3.85 Operations Manual (PDF)](docs/Parks_n_Peaks_v1.3.85_Operations_Manual.pdf)
+- [Windows v1.3.85 Quick Start (PDF)](docs/Parks_n_Peaks_v1.3.85_Quick_Start_Guide.pdf)
+- [Icom CAT Sharing v0.8.36 Quick Start (PDF)](docs/Icom_CAT_Sharing_v0.8.36_Quick_Start.pdf)
 
 ## Android tablet edition
 
