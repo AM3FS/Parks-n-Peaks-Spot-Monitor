@@ -4,9 +4,9 @@
 
 Developed by **VK3FS** · [3fs.net.au](https://3fs.net.au/)
 
-[**Download Windows v1.3.86 installer**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.86/ParksPeaksSpotMonitor_Setup_v1.3.86.exe) · [All releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
+[**Download v1.3.86 with CAT Sharing (recommended)**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.86/ParksPeaksSpotMonitor_Setup_v1.3.86_Combined.exe) · [Spot Monitor only](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.86/ParksPeaksSpotMonitor_Setup_v1.3.86.exe) · [All releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
 
-> **Windows v1.3.86 is the latest published release.** It fixes the update checker so GitHub `.exe` installer assets are recognised as well as ZIP distributions. The installer is published, but a complete installation test has **not been confirmed**. The v1.3.85 and v1.3.71 releases remain available. **Icom CAT Sharing v0.8.36** is a compatible, separately installed companion and is not bundled.
+> **Windows v1.3.86 is the latest published release.** It fixes the update checker so GitHub `.exe` installer assets are recognised as well as ZIP distributions. The installer is published, but a complete installation test has **not been confirmed**. The v1.3.85 and v1.3.71 releases remain available. The **combined installer includes Icom CAT Sharing v0.8.36** as an optional component; the smaller Spot Monitor-only installer excludes it. The combined installer has compiled and reached its component-selection screen, but a complete installation test has **not been confirmed**.
 
 ![Parks n Peaks Spot Monitor v1.3.71 historical Windows interface](spot-monitor-v1.3.71.webp)
 
@@ -37,11 +37,21 @@ The update checker now recognises Windows `.exe` installer assets alongside ZIP 
 
 ## Windows installation
 
-1. Open [Releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) and select the version you want.
-2. Download [**ParksPeaksSpotMonitor_Setup_v1.3.86.exe**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.86/ParksPeaksSpotMonitor_Setup_v1.3.86.exe) from the [v1.3.86 release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/v1.3.86). This is the latest published installer; full installation testing has not yet been confirmed.
-3. For a **source-and-EXE-builder ZIP**, extract the matching package and build on Windows using its included `BUILD_WINDOWS.bat`. Such a ZIP is not itself a compiled Windows installer.
-4. Complete Settings → Setup Wizard, select optional radio connections, and set your callsign and Maidenhead locator under Station Details.
-5. Check the radio frequency and mode before transmitting. The application can monitor spots without any CAT connection.
+Two Windows installers are available on the [v1.3.86 release page](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/v1.3.86):
+
+| Installer | Contents |
+| --- | --- |
+| [**Combined installer — recommended**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.86/ParksPeaksSpotMonitor_Setup_v1.3.86_Combined.exe) | Spot Monitor v1.3.86 and optional Icom CAT Sharing v0.8.36; includes documentation. CAT Sharing can be deselected during setup. |
+| [**Spot Monitor only**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.86/ParksPeaksSpotMonitor_Setup_v1.3.86.exe) | Spot Monitor v1.3.86 and its documentation, without the CAT Sharing application. |
+
+1. Select the installer that suits your station and run it on Windows.
+2. With the combined installer, choose whether to include **Icom CAT Sharing Server v0.8.36**.
+3. Complete Settings → Setup Wizard, select optional radio connections, and set your callsign and Maidenhead locator under Station Details.
+4. Check the radio frequency and mode before transmitting. The application can monitor spots without any CAT connection.
+
+**Testing note:** The combined setup has been compiled and its application-component selection screen verified, but a full install/uninstall test has not been confirmed. Back up your configurations before upgrading. The supplied com0com virtual serial-port driver is **not** bundled and must be installed separately if needed.
+
+For a **source-and-EXE-builder ZIP**, use its included Windows build scripts. A source archive is not itself a compiled installer.
 
 Virtual COM pairs, Icom USB drivers, radio CI-V configuration and third-party logging programs may require separate installation or configuration.
 
@@ -53,7 +63,9 @@ Virtual COM pairs, Icom USB drivers, radio CI-V configuration and third-party lo
 
 - [Windows v1.3.85 Operations Manual (PDF)](docs/Parks_n_Peaks_v1.3.85_Operations_Manual.pdf)
 - [Windows v1.3.85 Quick Start (PDF)](docs/Parks_n_Peaks_v1.3.85_Quick_Start_Guide.pdf)
-- [Icom CAT Sharing v0.8.36 Quick Start (PDF)](docs/Icom_CAT_Sharing_v0.8.36_Quick_Start.pdf)
+- [Icom CAT Sharing v0.8.36 Quick Start (PDF — earlier edition)](docs/Icom_CAT_Sharing_v0.8.36_Quick_Start.pdf)
+
+The **combined installer** includes the newer CAT Sharing Technical User Manual and Quick Start with expanded com0com and Logging Clients instructions; the repository-hosted CAT Sharing Quick Start above is an earlier edition.
 
 ## Android tablet edition
 
