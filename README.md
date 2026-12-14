@@ -63,9 +63,10 @@ Virtual COM pairs, Icom USB drivers, radio CI-V configuration and third-party lo
 
 - [Windows v1.3.85 Operations Manual (PDF)](docs/Parks_n_Peaks_v1.3.85_Operations_Manual.pdf)
 - [Windows v1.3.85 Quick Start (PDF)](docs/Parks_n_Peaks_v1.3.85_Quick_Start_Guide.pdf)
-- [Icom CAT Sharing v0.8.36 Quick Start (PDF — earlier edition)](docs/Icom_CAT_Sharing_v0.8.36_Quick_Start.pdf)
+- [Icom CAT Sharing v0.8.36 Technical User Manual (PDF)](docs/Icom_CAT_Sharing_v0.8.36_Technical_User_Manual_com0com.pdf) — detailed CI-V architecture, virtual COM setup, Logging Clients, LAN/tablet connectivity and troubleshooting.
+- [Icom CAT Sharing v0.8.36 Quick Start (PDF)](docs/Icom_CAT_Sharing_v0.8.36_Quick_Start_com0com.pdf) — updated com0com port-pair setup and client configuration.
 
-The **combined installer** includes the newer CAT Sharing Technical User Manual and Quick Start with expanded com0com and Logging Clients instructions; the repository-hosted CAT Sharing Quick Start above is an earlier edition.
+These are the **latest CAT Sharing manuals**, included in the combined installer. The [earlier CAT Sharing Quick Start](docs/Icom_CAT_Sharing_v0.8.36_Quick_Start.pdf) remains available for reference.
 
 ## Android tablet edition
 
