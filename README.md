@@ -8,9 +8,9 @@ Developed by **VK3FS** · [3fs.net.au](https://3fs.net.au/)
 
 > **Windows v1.3.86 is the latest published release.** It fixes the update checker so GitHub `.exe` installer assets are recognised as well as ZIP distributions. The installer is published, but a complete installation test has **not been confirmed**. The v1.3.85 and v1.3.71 releases remain available. The **combined installer includes Icom CAT Sharing v0.8.36** as an optional component; the smaller Spot Monitor-only installer excludes it. The combined installer has compiled and reached its component-selection screen, but a complete installation test has **not been confirmed**.
 
-![Parks n Peaks Spot Monitor v1.3.71 historical Windows interface](spot-monitor-v1.3.71.webp)
+![Parks n Peaks Spot Monitor v1.3.86 main window in Day Mode](docs/images/v1.3.86%20Main%20DAY.JPG)
 
-*Archived v1.3.71 screenshot. The current v1.3.86 interface uses compact Country and Program dropdowns and P1/P2 presets.*
+*Parks n Peaks Spot Monitor v1.3.86 — Day Mode with compact Country and Program filters, P1/P2 presets, HF Conditions, RainViewer and optional dual-radio CAT controls.*
 
 ## What Spot Monitor does
 
