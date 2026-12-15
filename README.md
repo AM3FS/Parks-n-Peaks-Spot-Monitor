@@ -4,9 +4,9 @@
 
 Developed by **VK3FS** · [3fs.net.au](https://3fs.net.au/)
 
-[**Download v1.3.86 with CAT Sharing (recommended)**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.86/ParksPeaksSpotMonitor_Setup_v1.3.86_Combined.exe) · [Spot Monitor only](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.86/ParksPeaksSpotMonitor_Setup_v1.3.86.exe) · [All releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
+[**Download v1.3.87 with CAT Sharing (recommended)**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.87/ParksPeaksSpotMonitor_Setup_v1.3.87_Combined.exe) · [Spot Monitor only](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.87/ParksPeaksSpotMonitor_Setup_v1.3.87.exe) · [All releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
 
-> **Windows v1.3.86 is the latest published release.** It fixes the update checker so GitHub `.exe` installer assets are recognised as well as ZIP distributions. The installer is published, but a complete installation test has **not been confirmed**. The v1.3.85 and v1.3.71 releases remain available. The **combined installer includes Icom CAT Sharing v0.8.36** as an optional component; the smaller Spot Monitor-only installer excludes it. The combined installer has compiled and reached its component-selection screen, but a complete installation test has **not been confirmed**.
+> **Windows v1.3.87 is the latest release.** Spot Monitor now checks [AUSParks](https://ausparks.com/spots.php) directly every 60 seconds, independently of Parks n Peaks. The combined installer includes optional **Icom CAT Sharing v0.8.36**.
 
 ![Parks n Peaks Spot Monitor v1.3.86 main window in Day Mode](docs/images/v1.3.86%20Main%20DAY.JPG)
 
@@ -14,9 +14,9 @@ Developed by **VK3FS** · [3fs.net.au](https://3fs.net.au/)
 
 ## What Spot Monitor does
 
-Spot Monitor displays live **POTA, WWFF, SOTA, SiOTA, ZLOTA, LLOTA and AUSParks** activation spots from the Parks n Peaks feed. A hunter can filter by mode, location and program, then view callsigns, frequency, park reference, spot age, park details, distance and bearing where available.
+Spot Monitor displays live **POTA, WWFF, SOTA, SiOTA, ZLOTA, LLOTA and AUSParks** activation spots from Parks n Peaks and AUSParks in one list. A hunter can filter by mode, location and program, then view callsigns, frequency, park reference, spot age, park details, distance and bearing where available.
 
-### Windows v1.3.86 features
+### Windows v1.3.87 features
 
 - **Live spot filters:** one-click All/SSB/AM/FM/FT8/FT4/CW mode buttons; Country and Program dropdowns. Country includes **All, VK only, ZL only, VK + ZL, Japan, United States and Europe**. International selections use the Worldwide feed as needed.
 - **P1/P2 snapshots:** save and recall Mode, Country and Program. Optionally capture the **actual CAT frequency and radio mode** for a specific HF or VHF/UHF slot; restoring radio state can be switched off under Display Options.
@@ -31,25 +31,29 @@ Spot Monitor displays live **POTA, WWFF, SOTA, SiOTA, ZLOTA, LLOTA and AUSParks*
 - **QRZ first names:** optional callsign lookup using your own QRZ credentials.
 - **Display options:** Day/Night/Auto themes, full/compact modes, optional CAT panel visibility and independent receiver AF-gain mute controls where supported.
 
+### Direct AUSParks spots in v1.3.87
+
+AUSParks activations can appear even when Parks n Peaks does not list them. If a spot gives only a band, such as `7`, it remains visible with click-to-tune disabled. This prevents the radio from tuning to 7.000 MHz when the exact frequency is unknown.
+
 ### v1.3.86 update-checker hotfix
 
 The update checker now recognises Windows `.exe` installer assets alongside ZIP distributions and offers a clear download option or release-page fallback. Downloads remain operator-controlled; installation is not started automatically. Users on older versions with ZIP-only checking may need to download this installer once from GitHub.
 
 ## Windows installation
 
-Two Windows installers are available on the [v1.3.86 release page](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/v1.3.86):
+Two Windows installers are available on the [v1.3.87 release page](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/v1.3.87):
 
 | Installer | Contents |
 | --- | --- |
-| [**Combined installer — recommended**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.86/ParksPeaksSpotMonitor_Setup_v1.3.86_Combined.exe) | Spot Monitor v1.3.86 and optional Icom CAT Sharing v0.8.36; includes documentation. CAT Sharing can be deselected during setup. |
-| [**Spot Monitor only**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.86/ParksPeaksSpotMonitor_Setup_v1.3.86.exe) | Spot Monitor v1.3.86 and its documentation, without the CAT Sharing application. |
+| [**Combined installer — recommended**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.87/ParksPeaksSpotMonitor_Setup_v1.3.87_Combined.exe) | Spot Monitor v1.3.87 and optional Icom CAT Sharing v0.8.36; includes documentation. CAT Sharing can be deselected during setup. |
+| [**Spot Monitor only**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.87/ParksPeaksSpotMonitor_Setup_v1.3.87.exe) | Spot Monitor v1.3.87 and its documentation, without the CAT Sharing application. |
 
 1. Select the installer that suits your station and run it on Windows.
 2. With the combined installer, choose whether to include **Icom CAT Sharing Server v0.8.36**.
 3. Complete Settings → Setup Wizard, select optional radio connections, and set your callsign and Maidenhead locator under Station Details.
 4. Check the radio frequency and mode before transmitting. The application can monitor spots without any CAT connection.
 
-**Testing note:** The combined setup has been compiled and its application-component selection screen verified, but a full install/uninstall test has not been confirmed. Back up your configurations before upgrading. The supplied com0com virtual serial-port driver is **not** bundled and must be installed separately if needed.
+**Installation note** — Back up your settings before upgrading. A full installation and uninstall test on a separate Windows PC remains unconfirmed. Install com0com separately if you need virtual serial ports.
 
 For a **source-and-EXE-builder ZIP**, use its included Windows build scripts. A source archive is not itself a compiled installer.
 
@@ -57,6 +61,7 @@ Virtual COM pairs, Icom USB drivers, radio CI-V configuration and third-party lo
 
 ## Documentation and version history
 
+- [Windows v1.3.87 AUSParks release notes](docs/windows-v1.3.87-release-notes.md)
 - [Windows v1.3.85 feature and release notes](docs/windows-v1.3.85-release-notes.md)
 - [Android installation guide](docs/android-installation.md)
 - [Android v1.0.22 release notes](docs/android-release-notes-v1.0.22.md)
