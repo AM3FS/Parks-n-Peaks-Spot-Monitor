@@ -4,7 +4,7 @@
 
 Developed by **VK3FS** · [3fs.net.au](https://3fs.net.au/)
 
-[**Download v1.3.87 with CAT Sharing (recommended)**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.87/ParksPeaksSpotMonitor_Setup_v1.3.87_Combined.exe) · [Spot Monitor only](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.87/ParksPeaksSpotMonitor_Setup_v1.3.87.exe) · [All releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android tablet release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) · [Android installation guide](docs/android-installation.md)
+[**Download v1.3.87 with CAT Sharing (recommended)**](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.87/ParksPeaksSpotMonitor_Setup_v1.3.87_Combined.exe) · [Spot Monitor only](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/download/v1.3.87/ParksPeaksSpotMonitor_Setup_v1.3.87.exe) · [All releases](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases) · [Android v1.0.60 APK](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/raw/refs/heads/main/downloads/android/ParksPeaksSpotMonitor_Android_v1.0.60.apk) · [Android installation guide](docs/android-installation.md)
 
 > **Windows v1.3.87 is the latest release.** Spot Monitor now checks [AUSParks](https://ausparks.com/spots.php) directly every 60 seconds, independently of Parks n Peaks. The combined installer includes optional **Icom CAT Sharing v0.8.36**.
 
@@ -64,7 +64,7 @@ Virtual COM pairs, Icom USB drivers, radio CI-V configuration and third-party lo
 - [Windows v1.3.87 AUSParks release notes](docs/windows-v1.3.87-release-notes.md)
 - [Windows v1.3.85 feature and release notes](docs/windows-v1.3.85-release-notes.md)
 - [Android installation guide](docs/android-installation.md)
-- [Android v1.0.22 release notes](docs/android-release-notes-v1.0.22.md)
+- [Android v1.0.60 release notes](docs/android-release-notes-v1.0.60.md)
 
 - [Windows v1.3.85 Operations Manual (PDF)](docs/Parks_n_Peaks_v1.3.85_Operations_Manual.pdf)
 - [Windows v1.3.85 Quick Start (PDF)](docs/Parks_n_Peaks_v1.3.85_Quick_Start_Guide.pdf)
@@ -75,9 +75,22 @@ These are the **latest CAT Sharing manuals**, included in the combined installer
 
 ## Android tablet edition
 
-The Android tablet application is developed and released separately from Windows. See the [Android release](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/releases/tag/android-v1.0.22) and [installation guide](docs/android-installation.md).
+**[Download Android v1.0.60 (signed APK)](https://github.com/AM3FS/Parks-n-Peaks-Spot-Monitor/raw/refs/heads/main/downloads/android/ParksPeaksSpotMonitor_Android_v1.0.60.apk)** · [Quick Start](docs/Spot_Monitor_Android_v1.0.60_Quick_Start_Guide_Rev3.pdf) · [Technical User Manual](docs/Spot_Monitor_Android_v1.0.60_Technical_User_Manual_Rev3.pdf) · [Installation](docs/android-installation.md) · [Release notes](docs/android-release-notes-v1.0.60.md)
 
-![Parks n Peaks Spot Monitor Android tablet in Day mode](screenshots/android-tablet-worldwide-day-v1.0.22.png)
+Use a landscape tablet running Android 8.0 or later with an internet connection. **No PC, server or radio is required** for live spots, filters, alerts, local Worked marks, HF Conditions or Rain Radar.
+
+Double-tap any column heading to sort, repeat to reverse, or tap a spot for details. The Country menu now includes Japan, United States and Europe.
+
+![Android v1.0.60 in Day mode](screenshots/android-v1.0.60-day.webp)
+
+<details>
+<summary>Night mode and optional Windows features</summary>
+
+![Android v1.0.60 in Night mode](screenshots/android-v1.0.60-night.webp)
+
+Windows Spot Monitor can synchronise Wanted lists and, in compatible builds, Worked marks. The optional Icom CAT Sharing server adds local receiver audio, S-meter readings and paired IC-7300 long-press tuning. Remote PTT is unavailable. Use these services only on a trusted private LAN.
+
+</details>
 
 ## Safety and support
 
